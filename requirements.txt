@@ -1,0 +1,5 @@
+# GUI (replaces system-dependent tkinter)
+PySide6>=6.5.0
+
+# Optional for development:
+# pytest>=7.0.0
